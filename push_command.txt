@@ -1,0 +1,3 @@
+cd C:\Users\Bogdan\java-KPI-2026
+$env:GIT_SSH_COMMAND="ssh -i id_ed25519_personal -o IdentitiesOnly=yes"
+git push origin main
