@@ -2,9 +2,9 @@ import java.util.Objects;
 
 public class Person {
 
-    private String lastName;
-    private String firstName;
-    private int age;
+    private final String lastName;
+    private final String firstName;
+    private final int age;
 
     public Person(String lastName, String firstName, int age) {
         this.lastName = lastName;
@@ -39,5 +39,10 @@ public class Person {
         return age == person.age
                 && Objects.equals(lastName, person.lastName)
                 && Objects.equals(firstName, person.firstName);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(lastName, firstName, age);
     }
 }
