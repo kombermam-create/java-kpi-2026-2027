@@ -47,16 +47,6 @@ public class ShapeModel {
         return sum;
     }
 
-    public int countByType(Class<? extends Shape> type) {
-        int count = 0;
-        for (Shape s : shapes) {
-            if (type.isInstance(s)) {
-                count++;
-            }
-        }
-        return count;
-    }
-
     public double totalAreaByType(Class<? extends Shape> type) {
         double sum = 0;
         for (Shape s : shapes) {

@@ -19,8 +19,8 @@ public class ShapeView {
         System.out.printf("%nСумарна площа всіх фігур: %.2f%n", area);
     }
 
-    public void printTotalAreaByType(String typeName, double area, boolean found) {
-        if (!found) {
+    public void printTotalAreaByType(String typeName, double area) {
+        if (area == 0) {
             System.out.println("\nФігур типу " + typeName + " у наборі не знайдено.");
         } else {
             System.out.printf("%nСумарна площа фігур типу %s: %.2f%n", typeName, area);
