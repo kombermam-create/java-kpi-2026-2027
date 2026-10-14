@@ -1,0 +1,8 @@
+mvn clean compile
+mvn exec:java '-Dexec.mainClass=Main'
+
+mvn test
+
+mvn clean compile
+
+mvn exec:java '-Dexec.mainClass=Main'
