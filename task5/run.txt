@@ -1,0 +1,4 @@
+chcp 65001
+
+mvn clean compile
+mvn exec:java '-Dexec.mainClass=Main'
