@@ -1,0 +1,30 @@
+2026-11-28 23:11:44 INFO  Main: Програма запущена
+2026-11-28 23:11:50 INFO  Main: Вибрано пункт меню: 1
+2026-11-28 23:12:03 INFO  Main: Текст зашифровано у файл secret.txt
+2026-11-28 23:12:03 INFO  Main: Текст розшифровано з файлу secret.txt
+2026-11-28 23:12:15 INFO  Main: Вибрано пункт меню: 7
+2026-11-28 23:12:15 WARN  Main: Невірний пункт меню: 7
+2026-11-28 23:12:23 INFO  Main: Вибрано пункт меню: 2
+2026-11-28 23:12:26 INFO  Main: Мову змінено на en
+2026-11-28 23:12:51 INFO  Main: Вибрано пункт меню: 1
+2026-11-28 23:12:56 WARN  Main: Порожній ключ шифрування
+2026-11-28 23:13:02 INFO  Main: Вибрано пункт меню: 1
+2026-11-28 23:13:19 ERROR Main: Помилка роботи з файлом nodir/x.txt
+java.io.FileNotFoundException: nodir\x.txt (The system cannot find the path specified)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:255)
+	at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:210)
+	at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:120)
+	at java.base/java.io.FileWriter.<init>(FileWriter.java:144)
+	at Cipher.encrypt(Cipher.java:13)
+	at Main.cipher(Main.java:81)
+	at Main.main(Main.java:29)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:478)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:453)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:317)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-11-28 23:13:28 INFO  Main: Вибрано пункт меню: 0
+2026-11-28 23:13:28 INFO  Main: Програма завершена
